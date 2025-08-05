@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f122af1b0d9fedb9b6e5c4a7e2b2a8d, type: 3}
+  m_Name: shotgun
+  m_EditorClassIdentifier: 
+  isAuto: 0
+  isMeele: 0
+  meleeRadius: 0
+  Ammo: 2
+  startAmmo: 2
+  damage: 1
+  bulletsPerShot: 8
+  bulletSpread: 8
+  firerate: 0.2
+  reloadTime: 0.3
+  shakeDureation: 0.15
+  shakeAmount: 0.6
+  soundName: shotgun
+  bullet: {fileID: 2065998128053953092, guid: 0b866485094ae27c0bfc3ac4f20f0d65, type: 3}
+  weaponSprite: {fileID: 21300000, guid: 641ad8d817d429d4b9e21c642f9fc16b, type: 3}
+  sideSprite: {fileID: 21300000, guid: 98e92ce5c997bab44b5b35ea4407da79, type: 3}
+  ammoSprite: {fileID: 21300000, guid: 7b79a2d40dacf3f449141e813cf5804c, type: 3}
+  meleeHitBoxPos: {fileID: 0}
+  firePoint: {fileID: 0}

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f122af1b0d9fedb9b6e5c4a7e2b2a8d, type: 3}
+  m_Name: smg
+  m_EditorClassIdentifier: 
+  isAuto: 1
+  isMeele: 0
+  meleeRadius: 0
+  Ammo: 0
+  startAmmo: 12
+  damage: 3
+  bulletsPerShot: 1
+  bulletSpread: 5
+  firerate: 0.1
+  reloadTime: 1
+  shakeDureation: 0.1
+  shakeAmount: 0.2
+  soundName: 
+  bullet: {fileID: 2065998128053953092, guid: 0b866485094ae27c0bfc3ac4f20f0d65, type: 3}
+  weaponSprite: {fileID: 21300000, guid: 44d7fee9614d69c489bb3e30400863e8, type: 3}
+  sideSprite: {fileID: 21300000, guid: 44d7fee9614d69c489bb3e30400863e8, type: 3}
+  ammoSprite: {fileID: 21300000, guid: 44d7fee9614d69c489bb3e30400863e8, type: 3}
+  meleeHitBoxPos: {fileID: 0}
+  firePoint: {fileID: 0}
